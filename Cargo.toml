@@ -1,0 +1,42 @@
+[package]
+name = "big-o-rust"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[[bin]]
+name = "ex01_verificar_primeiro"
+path = "src/ex01_verificar_primeiro.rs"
+
+[[bin]]
+name = "ex02_somar_lista"
+path = "src/ex02_somar_lista.rs"
+
+[[bin]]
+name = "ex03_busca_binaria"
+path = "src/ex03_busca_binaria.rs"
+
+[[bin]]
+name = "ex04_pares_com_soma"
+path = "src/ex04_pares_com_soma.rs"
+
+[[bin]]
+name = "ex05_imprimir_pares_e_pares"
+path = "src/ex05_imprimir_pares_e_pares.rs"
+
+[[bin]]
+name = "ex06_potencias_de_dois"
+path = "src/ex06_potencias_de_dois.rs"
+
+[[bin]]
+name = "ex07_fibonacci_recursivo"
+path = "src/ex07_fibonacci_recursivo.rs"
+
+[[bin]]
+name = "ex09_produto_de_matrizes"
+path = "src/ex09_produto_de_matrizes.rs"
+
+[[bin]]
+name = "ex10_merge_sort"
+path = "src/ex10_merge_sort.rs"
